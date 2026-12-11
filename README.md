@@ -23,3 +23,16 @@ Folder `alienwarehouse/` is a single-file HTML5 canvas wave shooter. It needs no
   Q Atomic Breath · E Creeper Blast (at cursor) · F SCP-096 Rage · R reload · P/Esc pause · M mute.
 - Waves raise the wanted level up to 6 stars. Every 6th wave brings a mothership.
 - Mobile: play in landscape. The left thumb moves; the right thumb drags to aim and fire (tap without dragging for auto-aim). On-screen MELEE / DASH / JUMP / RELOAD buttons, tap the ultimate icons or the squad bar to use them.
+
+### 3D edition (`alienwarehouse/3d.html`)
+
+A separate realistic 3D version built on Three.js, which is inlined so the file works offline as one ~1 MB HTML file. The 2D version above is unchanged.
+
+- Open `alienwarehouse/3d.html` in a browser. A desktop GPU is recommended; on phones, quality drops automatically (no shadows, fewer lights).
+- Graphics: physically based materials, real-time shadows, bloom, ACES tone mapping, fog, rain through the skylights, wet reflective puddles, volumetric light shafts, swinging lamps, and a city skyline with two kaiju (Magmasaur and a giant ape).
+- Third-person shooter camera over the shoulder. Click to capture the mouse.
+- Controls: WASD move · mouse look · LMB shoot · RMB aim · V melee · Shift dash · Space jump · R reload · 1-9/Tab switch hero ·
+  Q Magma Breath · E Boomer Strike · F SCP-096 Rage · P/Esc pause · M mute.
+- Mobile: play in landscape. The left side of the screen is the move stick and the right side drags to look. On-screen FIRE / MELEE / DASH / JUMP / RELOAD buttons, ultimates and the squad bar.
+- The 3D cast uses original characters (Dr. Hazard, Sparky, The Diver, Ranger, Rusty, Boomer, Amp, Chef-Bot, Hookjaw, Scrapjack, Phantom) instead of franchise characters, plus the SCP-173/682/096 (CC BY-SA). Characters are stylized, not photoreal likenesses.
+- Best wave is saved in the browser (localStorage).

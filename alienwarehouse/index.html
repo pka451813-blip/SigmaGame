@@ -202,7 +202,7 @@ const Music = {
   },
   play(s, t) {
     if (SND.muted) return;
-    const playing = G && (G.mode === 'play'), lvl = playing ? G.stars : 0, boss = playing && G.enemies.some(e => e.type === 'mother');
+    const playing = G && UI.screen === 'play', lvl = playing ? G.stars : 0, boss = playing && G.enemies.some(e => e.type === 'mother');
     const bar = (s >> 4) % 8, i = s & 15;
     const prog = [[45, 0], [41, 1], [48, 1], [43, 1], [45, 0], [41, 1], [43, 1], [40, 0]][bar]; // root, major?
     const root = prog[0] + (boss ? -1 : 0), maj = prog[1];

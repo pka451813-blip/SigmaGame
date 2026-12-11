@@ -1843,7 +1843,7 @@ function startGame(){
   if(!mission.pick) newPickup();
   if(!isTouch) canvas.requestPointerLock?.();
   big('МУРВИЛЬ','Город кошкомальчиков',2.5);
-  setTimeout(()=>toast('Кликни по экрану, чтобы крутить камеру мышью'),600);
+  setTimeout(()=>toast(isTouch?'Левый палец — идти, правый — крутить камеру':'Кликни по экрану, чтобы крутить камеру мышью'),600);
   setTimeout(()=>toast('Подойди к жёлтому маяку — там первая работа'),3000);
 }
 function setPause(on){ if(on){ if(game.state!=='play') return; game.state='pause'; $('pause').classList.remove('hidden'); if(document.pointerLockElement) document.exitPointerLock(); if(AU.ctx) AU.ctx.suspend(); }

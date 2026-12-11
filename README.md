@@ -22,3 +22,4 @@ Folder `alienwarehouse/` is a single-file HTML5 canvas wave shooter. It needs no
 - Controls: WASD/arrows move · mouse aim, LMB shoot · RMB/V melee · Shift dash · Space jump · 1-9/Tab switch hero ·
   Q Atomic Breath · E Creeper Blast (at cursor) · F SCP-096 Rage · R reload · P/Esc pause · M mute.
 - Waves raise the wanted level up to 6 stars. Every 6th wave brings a mothership.
+- Mobile: play in landscape. The left thumb moves; the right thumb drags to aim and fire (tap without dragging for auto-aim). On-screen MELEE / DASH / JUMP / RELOAD buttons, tap the ultimate icons or the squad bar to use them.

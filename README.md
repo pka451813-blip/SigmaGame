@@ -12,3 +12,13 @@ hello
 - `catcity/three-bundle.js` — библиотека Three.js, собранная в один файл, интернет для игры не нужен.
 - Управление: WASD, мышь, Shift, Пробел, F (машина), ЛКМ (толчок), Q (мяу/гудок), T (быстрее время), Esc (пауза).
   На телефоне — джойстик слева и кнопки справа.
+
+## Grand Theft Auto VII: Alien Warehouse Riot (fan-made parody)
+
+Folder `alienwarehouse/` is a single-file HTML5 canvas wave shooter. It needs no assets or libraries: all graphics are drawn in code and all sound (gunfire, lasers, explosions, synth music) is synthesized with Web Audio.
+
+- Open `alienwarehouse/index.html` straight in a browser (double-click works, no server needed).
+- Choose 1 of 9 heroes. The rest of the squad (FNAF crew, SCP-173/682/096, Creeper) fights as AI, while Godzilla and King Kong brawl in the background and hit UFOs.
+- Controls: WASD/arrows move · mouse aim, LMB shoot · RMB/V melee · Shift dash · Space jump · 1-9/Tab switch hero ·
+  Q Atomic Breath · E Creeper Blast (at cursor) · F SCP-096 Rage · R reload · P/Esc pause · M mute.
+- Waves raise the wanted level up to 6 stars. Every 6th wave brings a mothership.
